@@ -1,3 +1,9 @@
+New firmware 1.83. Adds everything 1.82, plus graphic representations of the pots, plus 3 modes to run the synth:
+-Drum: The classic generative drum secuencer
+-Midi: Play as a synth via USB Midi
+-Both: The generative drum secuencer plus you can pitch the notes of the sequencer with the USB Midi
+
+
 New firmware 1.82. It runs on ONO-SENDAI and Wintermute synths. It adds a midi mode so you can play your unit as a synth instead of the classic drum machine.
 
 Just pulse right button to toggle between drum machine and synth mode. Connect with a midi USB sending device (for example, Ableton Live). In Ableton, select ONO-SENDAI MIDI as midi out and you can play it with a keyboard. You probably want to set the last pot into center position for it to play chromatically, or move it to get percussive non chromatic stuff
